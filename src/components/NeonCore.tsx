@@ -238,14 +238,14 @@ const NeonCore: React.FC = () => {
     }
 
     setFormStatus('validating')
-    // Simulate API call
     setTimeout(() => {
       setFormStatus('success')
       setFormError('')
       setTimeout(() => {
+        window.open('https://aurora33.org', '_blank', 'noopener,noreferrer')
         setFormEmail('')
         setFormStatus('idle')
-      }, 2000)
+      }, 800)
     }, 500)
   }
 
@@ -945,11 +945,11 @@ const NeonCore: React.FC = () => {
             <ul className="space-y-3 text-gray-300 text-sm">
               <li>
                 <a
-                  href="mailto:contacto@aurora33.org"
+                  href="mailto:hola@aurora33.org"
                   className="hover:text-cyan-400 hover:translate-x-1 transition-all duration-base inline-flex items-center gap-2"
                   aria-label="Enviar email"
                 >
-                  <span className="text-cyan-400">✉</span> contacto@aurora33.org
+                  <span className="text-cyan-400">✉</span> hola@aurora33.org
                 </a>
               </li>
               <li>
@@ -985,7 +985,9 @@ const NeonCore: React.FC = () => {
         <div className="text-center text-gray-700 text-xs font-mono uppercase border-t border-gray-900 pt-8">
           Copyright © 2025 Neon Core. Built with love and AI by{' '}
           <a
-            href="#"
+            href="https://aurora33.org"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-cyan-400 hover:text-white hover:underline transition-colors duration-base"
           >
             aurora33
