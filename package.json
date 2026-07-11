@@ -2,6 +2,10 @@
   "name": "neon-core",
   "version": "1.0.0",
   "main": "index.js",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
